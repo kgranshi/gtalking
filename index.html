@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="ne"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#06142e"><meta name="description" content="G Talking — तपाईंको नेपाली AI साथी"><title>G Talking — नेपाली AI साथी</title><link rel="stylesheet" href="style.css"></head>
+<body><main class="app">
+<header><div class="brand"><span class="brandmark">G</span><div><h1>G Talking</h1><small>तपाईंको नेपाली AI साथी</small></div></div><button id="settingsBtn" class="iconbtn" aria-label="सेटिङ">⚙</button></header>
+<section class="robotstage" aria-label="G रोबोट"><div class="halo"></div><div id="robot" class="robot idle"><div class="antenna"></div><div class="head"><div class="ear left"></div><div class="ear right"></div><div class="face"><div class="eyes"><i></i><i></i></div><div class="mouth"></div></div><div class="headG">G</div></div><div class="body"><b>G</b><span class="chestlight"></span></div><div class="arm armL"></div><div class="arm armR"></div></div><div id="status" class="status">नमस्कार! म G हुँ। कुरा गरौँ?</div></section>
+<section class="chat" id="chat" aria-live="polite"><div class="bubble gmsg">नमस्कार! 😊 म G हुँ। तपाईंलाई केमा सहयोग गरौँ?</div></section>
+<div class="quick"><button data-prompt="आजको दिन रमाइलो बनाउने केही सुझाव देऊ।">☀️ आजको सुझाव</button><button data-prompt="मलाई एउटा रमाइलो कथा सुनाऊ।">📖 कथा सुनाऊ</button><button data-prompt="मसँग नेपालीमा सामान्य कुराकानी गर।">💬 गफ गरौँ</button></div>
+<div class="composer"><button id="micBtn" class="mic" aria-label="बोल्न थिच्नुहोस्">🎙</button><input id="message" placeholder="G सँग कुरा लेख्नुहोस्…" autocomplete="off"><button id="sendBtn" class="send">➤</button></div>
+<footer><span>G तपाईंको कुरा सुन्न तयार छ</span><span id="voiceState">आवाज: उपकरणअनुसार उपलब्ध</span></footer>
+</main>
+<dialog id="settings"><form method="dialog"><h2>G सँगको अनुभव</h2><label>तपाईंको उमेर समूह<select id="ageGroup"><option value="adult">१८ वर्ष वा माथि</option><option value="teen">१३–१७ वर्ष</option><option value="child">१३ वर्षभन्दा कम</option><option value="senior">ज्येष्ठ नागरिक</option></select></label><p class="hint">G ले तपाईंले छानेको उमेर समूह र कुराकानीको शैलीअनुसार भाषा तथा व्यवहार मिलाउनेछ। बच्चाहरूका लागि सुरक्षित, उमेरअनुकूल जवाफ दिन्छ।</p><label class="check"><input type="checkbox" id="speakReply" checked> जवाफ आवाजमा पनि सुनाउने</label><button class="send wide">ठीक छ</button></form></dialog>
+<script src="app.js"></script></body></html>
