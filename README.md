@@ -1,0 +1,2 @@
+# gtalking
+talking with ai
